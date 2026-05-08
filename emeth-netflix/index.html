@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Now Playing Movies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="logo">NETFLIX STYLE</h1>
+    <p class="subtitle">현재 상영 영화</p>
+  </header>
+
+  <main class="content">
+    <section class="movie-section" aria-labelledby="movie-list-title">
+      <h2 id="movie-list-title">Now Playing</h2>
+      <p id="status-message" class="status">영화 정보를 불러오는 중...</p>
+      <div id="movie-list" class="movie-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
